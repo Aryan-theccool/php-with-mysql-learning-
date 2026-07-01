@@ -1,0 +1,12 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.cont{
+    background-color: lightgray;
+    padding: 20px;
+    margin: 20px;
+    color: black;
+    text-align: center;
+}
